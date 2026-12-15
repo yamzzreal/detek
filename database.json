@@ -1,0 +1,627 @@
+{
+  "users": {
+    "8920279824": {
+      "id": "8920279824",
+      "name": "BIJI",
+      "tier": "ADMIN",
+      "deteksi": 8108,
+      "today": 8108,
+      "joinedAt": "2026-12-01T21:45:42.658Z"
+    },
+    "8752248620": {
+      "id": "8752248620",
+      "name": "whenn ya rcv",
+      "tier": "ADMIN",
+      "deteksi": 234,
+      "today": 234,
+      "joinedAt": "2026-12-02T03:40:40.524Z",
+      "lastDetectDate": "2026-12-02",
+      "detectToday": 5,
+      "expiredAt": null
+    },
+    "9264081364": {
+      "name": "Yamzz",
+      "tier": "ADMIN",
+      "deteksi": 65,
+      "today": 65,
+      "joinedAt": "2026-12-02T09:05:29.042Z",
+      "expiredAt": null,
+      "lastDetectDate": "2026-12-05",
+      "detectToday": 5
+    },
+    "6955779547": {
+      "id": "6955779547",
+      "name": "NEXA DIGITAL",
+      "tier": "FREE",
+      "deteksi": 1,
+      "today": 1,
+      "joinedAt": "2026-12-06T23:50:16.642Z",
+      "lastDetectDate": "2026-12-08",
+      "detectToday": 1
+    },
+    "6469713564": {
+      "id": "6469713564",
+      "name": "kkkkkkkkk",
+      "tier": "FREE",
+      "deteksi": 0,
+      "today": 0,
+      "joinedAt": "2026-12-08T13:01:05.685Z"
+    }
+  },
+  "stats": {
+    "total_user": 6,
+    "total_deteksi": 13151,
+    "free": 4,
+    "premium": 1,
+    "super": 0,
+    "revenue": 10000,
+    "trx": 1
+  },
+  "config": {
+    "notification_group_ids": [
+      -1003989307050,
+      -1003998838879
+    ],
+    "verification_group_id": null,
+    "verification_group_ids": [
+      -1003989307050,
+      -1003998838879
+    ],
+    "verification_links": [
+      "https://t.me/+qjoDdXiwhcozNzY9",
+      "https://t.me/+6D0xJQm4K11mYTk1"
+    ],
+    "verification_link": null,
+    "proxies": [
+  {
+    "id": "1794128740801",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ad",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740802",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ae",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740803",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.af",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740804",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ag",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740805",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ai",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740806",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.al",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740807",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.am",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740808",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ao",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740809",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.aq",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740810",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ar",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740811",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.as",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740812",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.at",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740813",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.au",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740814",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.aw",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740815",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ax",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740816",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.az",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740817",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ba",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740818",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bb",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740819",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bd",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740820",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.be",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740821",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bf",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740822",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bg",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740823",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bh",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740824",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bi",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740825",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bj",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740826",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bl",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740827",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bm",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740828",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bn",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740829",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bo",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740830",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.br",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740831",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bs",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740832",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bt",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740833",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bw",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740834",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.by",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740835",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.bz",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740836",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ca",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740837",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cc",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740838",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cd",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740839",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cf",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740840",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cg",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740841",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ch",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740842",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ci",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740843",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.ck",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740844",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cl",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740845",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cm",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740846",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cn",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740847",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.co",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740848",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cr",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740849",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cu",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740850",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cv",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740851",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cw",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740852",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cx",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740853",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cy",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  },
+  {
+    "id": "1794128740854",
+    "host": "gw.dataimpulse.com",
+    "port": "823",
+    "user": "6b0dca09ccb20a3d767e__cr.cz",
+    "pass": "37c8b03228494318",
+    "status": "online",
+    "addedAt": "2026-11-29T01:00:08.147Z"
+  }
+    ],
+    "default_proxy_id": null,
+    "welcome_enabled": false,
+    "email_senders": [],
+    "email_recipients": [],
+    "email_app_passwords": [],
+    "email_sender_last_used": {},
+    "email_templates": [
+      {
+        "name": "Metode 1",
+        "body": "Yth. Tim Dukungan,\n\nSaya ingin mengajukan peninjauan untuk nomor WhatsApp {nomor}. Mohon informasikan proses resmi yang perlu saya ikuti.\n\nTerima kasih."
+      },
+      {
+        "name": "Metode 2",
+        "body": "Halo Tim Dukungan WhatsApp,\n\nMohon bantu tinjau status akun dengan nomor {nomor}. Jika diperlukan, saya bersedia memberikan informasi tambahan melalui kanal resmi.\n\nTerima kasih."
+      }
+    ],
+    "tiers": {
+      "FREE": {
+        "maxBatch": 5,
+        "cooldownSeconds": 0,
+        "prices": {}
+      },
+      "VIP": {
+        "maxBatch": 100,
+        "cooldownSeconds": 30,
+        "prices": {
+          "1": 5000,
+          "3": 10000,
+          "7": 20000,
+          "15": 35000,
+          "30": 50000
+        }
+      },
+      "VVIP": {
+        "maxBatch": 500,
+        "cooldownSeconds": 0,
+        "prices": {
+          "1": 8000,
+          "3": 15000,
+          "7": 30000,
+          "30": 80000
+        }
+      }
+    },
+    "freeDailyLimitEnabled": true,
+    "freeDailyLimit": 5,
+    "upgradeEnabled": true,
+    "payment_methods": [
+      {
+        "name": "DANA",
+        "detail": "0881024256129 A/N RYAN RAMADHAN",
+        "addedAt": "2026-12-02T12:01:44.498Z"
+      },
+      {
+        "name": "QRIS",
+        "detail": "YAMZZ MARKET",
+        "addedAt": "2026-12-02T12:02:02.751Z"
+      }
+    ],
+    "menu_banner_file_id": "AgACAgUAAxkBAAISP2sXD5MHZlNy8k1GlMtNyA57eV80AAKWF2sb9UK5VGyeKBcgge9zAQADAgADeAADPQQ",
+    "admin_ids": [
+      "9264081364"
+    ]
+  }
+}
